@@ -46,7 +46,7 @@ x install tokei
 
 ## 流行度
 
-- **Star**: 15,236 · **Fork**: 739 · **开放 issue**: 0 · **贡献者**: 313
+- **Star**: 15,240 · **Fork**: 740 · **开放 issue**: 0 · **贡献者**: 313
 
 ## 累计统计
 
@@ -56,12 +56,30 @@ x install tokei
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 0 | 0 | 10 | 0 | 0 | 0 |
-| last60d | 2026-10-20 | 0 | 0 | 19 | 0 | 0 | 0 |
-| 90d | 2026-09-20 | 0 | 0 | 25 | 0 | 0 | 0 |
-| last180d | 2026-06-22 | 1 | 0 | 36 | 0 | 0 | 2 |
-| 360d | 2025-12-24 | 2 | 11 | 55 | 0 | 0 | 12 |
-| last720d | 2024-12-29 | 5 | 26 | 91 | 0 | 0 | 37 |
+| 30d | 2026-11-20 | 0 | 0 | 10 | 0 | 0 | 0 |
+| last60d | 2026-10-21 | 0 | 0 | 18 | 0 | 0 | 0 |
+| 90d | 2026-09-21 | 0 | 0 | 25 | 0 | 0 | 0 |
+| last180d | 2026-06-23 | 1 | 0 | 35 | 0 | 0 | 2 |
+| 360d | 2025-12-25 | 2 | 10 | 55 | 0 | 0 | 12 |
+| last720d | 2024-12-30 | 5 | 26 | 91 | 0 | 0 | 37 |
+
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/tokei) 上共有 **95** 个发行版报告此项目。**39** 个 ✅ 已是最新上游版本，**39** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Debian unstable | `15.0.0` | ✅ latest |
+| Debian 14 | `15.0.0` | ✅ latest |
+| Debian 13 | `12.1.2` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `13.0.0` | ⚠️ outdated |
+| Arch | `15.0.0` | ✅ latest |
+| Homebrew | `15.0.0` | ✅ latest |
+| Fedora rawhide | `15.0.0` | ✅ latest |
+| Nix unstable | `15.0.0` | ✅ latest |
+| Void | `15.0.0` | ✅ latest |
+| Alpine edge | `14.0.0` | ⚠️ outdated |
+| openSUSE Tumbleweed | `14.0.0` | ⚠️ outdated |
 
 ## 改进这些数据
 
@@ -72,4 +90,4 @@ tokei 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261219.yml` · 2026-12-19T05:31:58Z._
+_数据快照: `data/card/261220.yml` · 2026-12-20T05:24:29Z._
