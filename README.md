@@ -46,22 +46,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 15,247 · **Forks**: 743 · **Open issues**: 0 · **Contributors**: 313
+- **Stars**: 15,249 · **Forks**: 744 · **Open issues**: 0 · **Contributors**: 313
 
 ## Totals (cumulative)
 
-- **Releases**: 65 · **Merged PRs**: 601 · **Open PRs**: 118 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 1119
+- **Releases**: 65 · **Merged PRs**: 601 · **Open PRs**: 119 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 1119
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 0 | 0 | 13 | 0 | 0 | 0 |
-| last60d | 2026-10-24 | 0 | 0 | 21 | 0 | 0 | 0 |
-| 90d | 2026-09-24 | 0 | 0 | 26 | 0 | 0 | 0 |
-| last180d | 2026-06-26 | 1 | 0 | 38 | 0 | 0 | 2 |
-| 360d | 2025-12-28 | 2 | 10 | 57 | 0 | 0 | 10 |
-| last720d | 2025-01-02 | 5 | 26 | 94 | 0 | 0 | 37 |
+| 30d | 2026-11-24 | 0 | 0 | 14 | 0 | 0 | 0 |
+| last60d | 2026-10-25 | 0 | 0 | 22 | 0 | 0 | 0 |
+| 90d | 2026-09-25 | 0 | 0 | 27 | 0 | 0 | 0 |
+| last180d | 2026-06-27 | 1 | 0 | 39 | 0 | 0 | 2 |
+| 360d | 2025-12-29 | 2 | 10 | 58 | 0 | 0 | 10 |
+| last720d | 2025-01-03 | 5 | 26 | 95 | 0 | 0 | 37 |
 
 ## Improve this data
 
@@ -72,4 +72,4 @@ Install metadata for tokei lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T06:58:21Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T06:29:36Z._
