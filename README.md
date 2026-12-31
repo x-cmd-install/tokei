@@ -26,13 +26,13 @@ Total: **6,171** lines of code across **33** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **4.6 / 10**
+Overall score: **4.2 / 10**
 
 Lowest-scoring checks:
 
-- **Maintained** (3/10) — 4 commit(s) and 0 issue activity found in the last 90 days -- score normalized to 3
-- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
+- **Maintained** (0/10) — 0 commit(s) and 0 issue activity found in the last 90 days -- score normalized to 0
 - **Packaging** (-1/10) — packaging workflow not detected
+- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 
 ## Source
 
@@ -46,7 +46,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 15,271 · **Forks**: 747 · **Open issues**: 0 · **Contributors**: 313
+- **Stars**: 15,274 · **Forks**: 747 · **Open issues**: 0 · **Contributors**: 313
 
 ## Totals (cumulative)
 
@@ -56,12 +56,30 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 0 | 0 | 14 | 0 | 0 | 0 |
-| last60d | 2026-10-31 | 0 | 0 | 20 | 0 | 0 | 0 |
-| 90d | 2026-10-01 | 0 | 0 | 27 | 0 | 0 | 0 |
-| last180d | 2026-07-03 | 1 | 0 | 41 | 0 | 0 | 2 |
-| 360d | 2026-01-04 | 1 | 8 | 60 | 0 | 0 | 8 |
-| last720d | 2025-01-09 | 5 | 26 | 97 | 0 | 0 | 37 |
+| 30d | 2026-12-01 | 0 | 0 | 14 | 0 | 0 | 0 |
+| last60d | 2026-11-01 | 0 | 0 | 20 | 0 | 0 | 0 |
+| 90d | 2026-10-02 | 0 | 0 | 27 | 0 | 0 | 0 |
+| last180d | 2026-07-04 | 1 | 0 | 41 | 0 | 0 | 2 |
+| 360d | 2026-01-05 | 1 | 8 | 60 | 0 | 0 | 8 |
+| last720d | 2025-01-10 | 5 | 26 | 97 | 0 | 0 | 37 |
+
+## Distribution status
+
+Reported by **95** distros on [repology.org](https://repology.org/project/tokei). **38** are ✅ on the latest upstream release, **39** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `15.0.0` | ✅ latest |
+| Debian 14 | `15.0.0` | ✅ latest |
+| Debian 13 | `12.1.2` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `13.0.0` | ⚠️ outdated |
+| Arch | `15.0.0` | ✅ latest |
+| Homebrew | `15.0.0` | ✅ latest |
+| Fedora rawhide | `15.0.0` | ✅ latest |
+| Nix unstable | `15.0.0` | ✅ latest |
+| Void | `15.0.0` | ✅ latest |
+| Alpine edge | `14.0.0` | ⚠️ outdated |
+| openSUSE Tumbleweed | `14.0.0` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -72,4 +90,4 @@ Install metadata for tokei lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T06:56:45Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T06:58:15Z._
